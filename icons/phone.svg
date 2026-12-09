@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+  <rect x="14" y="4.5" width="22" height="41" rx="4" stroke="url(#phone-gradient)" stroke-width="2.6"/>
+  <path d="M21 9.2h8" stroke="url(#phone-gradient)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="25" cy="39.2" r="1.7" fill="url(#phone-gradient)"/>
+  <defs>
+    <linearGradient id="phone-gradient" x1="25" y1="4" x2="25" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF050D"/>
+      <stop offset="1" stop-color="#061161" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+</svg>
