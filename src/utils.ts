@@ -10,6 +10,8 @@ export interface Contact {
   copyLabel: string;
 }
 
+const asset = (file: string) => `${import.meta.env.BASE_URL}${file}`;
+
 export const contacts: Contact[] = [
   {
     value: "erictavares35@gmail.com",
@@ -25,49 +27,49 @@ export const links: BioLink[] = [
   {
     label: "Currículo",
     href: "https://eryktavares-portfolio.netlify.app/assets/download/EricTavares-CV.pdf",
-    icon: "/icons/cv.svg",
+    icon: asset("icons/cv.svg"),
     external: true,
   },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/eryk-t-7879a7ba/",
-    icon: "/icons/linkedin.svg",
+    icon: asset("icons/linkedin.svg"),
     external: true,
   },
   {
     label: "Portfólio",
     href: "https://eryktavares-portfolio.netlify.app/home",
-    icon: "/icons/portfolio.svg",
+    icon: asset("icons/portfolio.svg"),
     external: true,
   },
   {
     label: "GitHub",
     href: "https://github.com/ErykTavares",
-    icon: "/icons/github.svg",
+    icon: asset("icons/github.svg"),
     external: true,
   },
   {
     label: "Instagram",
     href: "https://www.instagram.com/dev_eryktavares/?hl=pt-br",
-    icon: "/icons/instagram.svg",
+    icon: asset("icons/instagram.svg"),
     external: true,
   },
   {
     label: "YouTube",
     href: "https://www.youtube.com/channel/UCvLrUAMzmxB-H0iK8H7ReQg",
-    icon: "/icons/youtube.svg",
+    icon: asset("icons/youtube.svg"),
     external: true,
   },
   {
     label: "WhatsApp",
     href: "https://api.whatsapp.com/send?phone=557591952463",
-    icon: "/icons/whatsapp.svg",
+    icon: asset("icons/whatsapp.svg"),
     external: true,
   },
   {
     label: "Discord",
     href: "https://discord.com/users/859431514449379358",
-    icon: "/icons/discord.svg",
+    icon: asset("icons/discord.svg"),
     external: true,
   },
 ];
