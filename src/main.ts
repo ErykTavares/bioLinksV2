@@ -1,3 +1,4 @@
+import "./style.css";
 import { links, type BioLink, contacts, type Contact } from "./utils";
 
 const contactsRoot = document.querySelector<HTMLElement>("#contacts");
